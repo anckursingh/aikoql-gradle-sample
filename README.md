@@ -1,5 +1,7 @@
 # AIKOQL Java SDK — Gradle Build Scan sample
 
+**Build Scan (SDK 0.5.2, live test against the released 0.5.2 server):** https://gradle.com/s/456c7tdqtvboc
+
 This is a small, real Gradle consumer project for AIKOQL's published Java SDK.
 It deliberately does **not** wrap AIKOQL's Rust workspace in Gradle. Instead,
 it demonstrates the JVM integration surface that a Java application would
